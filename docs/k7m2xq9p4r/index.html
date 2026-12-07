@@ -1,31 +1,58 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Tvůj přístup</title>
+<title>Mistr Přípravků — Tvůj přístup</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  html, body { margin:0; background:#FAF7F2; color:#2B2522; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  .wrap { max-width:560px; margin:0 auto; padding:64px 20px; text-align:center; }
-  .badge { display:inline-block; font-size:12px; letter-spacing:.08em; text-transform:uppercase; background:#EFE6DA; padding:6px 12px; border-radius:99px; }
-  h1 { font-size:28px; line-height:1.2; margin:18px 0 10px; }
-  p { font-size:17px; line-height:1.55; color:#5B514B; }
-  .card { background:#fff; border:1px solid #EAE0D5; border-radius:16px; padding:24px 20px; margin-top:28px; }
-  .dot { display:inline-block; width:10px; height:10px; border-radius:50%; background:#1F9D55; margin-right:8px; animation:p 1.6s infinite; }
-  @keyframes p { 50% { opacity:.3; } }
-  @media (prefers-reduced-motion: reduce) { .dot { animation:none; } }
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Manrope',system-ui,sans-serif;background:#f4efe4;color:#16191c;min-height:100vh}
+.hero{background:#14181c;padding:40px 20px 32px;text-align:center}
+.badge{display:inline-block;background:rgba(255,194,26,.15);border:1px solid rgba(255,194,26,.4);color:#ffc21a;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 16px;border-radius:20px;margin-bottom:14px}
+.hero h1{font-size:clamp(20px,4.5vw,30px);font-weight:800;color:#fff;line-height:1.3;margin-bottom:8px}
+.hero p{font-size:13px;color:rgba(255,255,255,.65);line-height:1.6;max-width:460px;margin:0 auto}
+.main{max-width:640px;margin:0 auto;padding:28px 16px 60px}
+.section-title{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8a7f72;margin:28px 0 14px}
+.card{background:#fff;border-radius:14px;padding:20px 22px;margin-bottom:12px;border:1.5px solid #e1d9c8;display:flex;align-items:center;gap:16px}
+.card-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;background:#14181c}
+.card-info{flex:1;min-width:0}
+.card-label{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#a09080;margin-bottom:4px}
+.card-title{font-size:14px;font-weight:700;color:#16191c;line-height:1.3;margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;gap:7px;background:#ffc21a;color:#1a1400;text-decoration:none;font-size:12px;font-weight:800;padding:9px 20px;border-radius:30px;letter-spacing:.02em;transition:background .15s}
+.btn:hover{background:#c99300}
+.btn svg{width:14px;height:14px;flex-shrink:0}
+.note{background:#fff8e6;border:1.5px solid #ffe07a;border-radius:10px;padding:14px 18px;margin-top:28px;font-size:12px;color:#665000;line-height:1.6}
+.note strong{color:#3d2f00}
+footer{text-align:center;padding:20px;font-size:11px;color:#a09080}
 </style>
 </head>
 <body>
-  <div class="wrap">
-    <span class="badge">Nákup potvrzen</span>
-    <h1>Mistr Přípravků — 80 Plánů na Dílenské Přípravky</h1>
-    <p>Děkujeme! Dokončujeme přípravu tvého materiálu. Tato stránka se brzy aktualizuje se všemi tvými soubory.</p>
-    <div class="card">
-      <p><span class="dot"></span><strong>Ulož si tento odkaz</strong></p>
-      <p>Je to tvůj doživotní přístup. Vrať se za pár hodin a najdeš hlavní produkt i všechny bonusy.</p>
+<div class="hero">
+  <div class="badge">Nákup potvrzen</div>
+  <h1>Mistr Přípravků<br>80 Plánů na Dílenské Přípravky</h1>
+  <p>Děkujeme za nákup! Níže najdeš přímé odkazy ke stažení tvých souborů.</p>
+</div>
+<div class="main">
+  <div class="section-title">Tvůj přístup</div>
+
+  <div class="card">
+    <div class="card-icon">📐</div>
+    <div class="card-info">
+      <div class="card-label">Hlavní produkt + 7 bonusů</div>
+      <div class="card-title">Mistr Přípravků — 80 Plánů na Dílenské Přípravky</div>
+      <a class="btn" href="principal-80-planu.pdf" download>
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 12l-4-4h2.5V3h3v5H12L8 12zm-5 2h10v-1.5H3V14z"/></svg>
+        Stáhnout PDF
+      </a>
     </div>
   </div>
+
+  <div class="note">
+    <strong>Tvůj doživotní přístup.</strong> Ulož si tento odkaz — kdykoli se sem vrátíš, najdeš své soubory ke stažení. Pokud máš dotaz, odpověz na email s potvrzením objednávky.
+  </div>
+</div>
+<footer>© Mistr Přípravků · Digitální obsah, jednorázová platba</footer>
 </body>
 </html>
