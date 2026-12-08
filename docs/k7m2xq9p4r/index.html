@@ -19,13 +19,25 @@ body{font-family:'Manrope',system-ui,sans-serif;background:#f4efe4;color:#16191c
 .card-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;background:#14181c}
 .card-info{flex:1;min-width:0}
 .card-label{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#a09080;margin-bottom:4px}
-.card-title{font-size:14px;font-weight:700;color:#16191c;line-height:1.3;margin-bottom:10px}
+.card-title{font-size:14px;font-weight:700;color:#16191c;line-height:1.3;margin-bottom:4px}
+.card-desc{font-size:12px;color:#8a7f72;line-height:1.5;margin-bottom:10px}
 .btn{display:inline-flex;align-items:center;gap:7px;background:#ffc21a;color:#1a1400;text-decoration:none;font-size:12px;font-weight:800;padding:9px 20px;border-radius:30px;letter-spacing:.02em;transition:background .15s}
 .btn:hover{background:#c99300}
+.btn-outline{background:transparent;border:1.5px solid #ffc21a;color:#ffc21a}
+.btn-outline:hover{background:#ffc21a;color:#1a1400}
 .btn svg{width:14px;height:14px;flex-shrink:0}
 .note{background:#fff8e6;border:1.5px solid #ffe07a;border-radius:10px;padding:14px 18px;margin-top:28px;font-size:12px;color:#665000;line-height:1.6}
 .note strong{color:#3d2f00}
 footer{text-align:center;padding:20px;font-size:11px;color:#a09080}
+
+/* Bonus badge */
+.card-icon.b1{background:#1a2a1a}
+.card-icon.b2{background:#1a1a2a}
+.card-icon.b3{background:#2a1a1a}
+.card-icon.b4{background:#1a2a2a}
+.card-icon.b5{background:#2a1a2a}
+.card-icon.b6{background:#2a2a1a}
+.card-icon.b7{background:#1a2010}
 </style>
 </head>
 <body>
@@ -35,16 +47,110 @@ footer{text-align:center;padding:20px;font-size:11px;color:#a09080}
   <p>Děkujeme za nákup! Níže najdeš přímé odkazy ke stažení tvých souborů.</p>
 </div>
 <div class="main">
-  <div class="section-title">Tvůj přístup</div>
+  <div class="section-title">Hlavní produkt</div>
 
   <div class="card">
     <div class="card-icon">📐</div>
     <div class="card-info">
-      <div class="card-label">Hlavní produkt + 7 bonusů</div>
+      <div class="card-label">Hlavní produkt</div>
       <div class="card-title">Mistr Přípravků — 80 Plánů na Dílenské Přípravky</div>
-      <a class="btn" href="principal-80-planu.pdf" download>
+      <div class="card-desc">93 stran · Všechny přípravky s technickými výkresy, rozměry a fotkami</div>
+      <a class="btn" href="mistr-pripravku-cz-80-planu.pdf" download>
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 12l-4-4h2.5V3h3v5H12L8 12zm-5 2h10v-1.5H3V14z"/></svg>
+        Stáhnout PDF (93 stran)
+      </a>
+    </div>
+  </div>
+
+  <div class="section-title">Tvoje bonusy (7 bonusů)</div>
+
+  <div class="card">
+    <div class="card-icon b1">🛒</div>
+    <div class="card-info">
+      <div class="card-label">Bonus B1</div>
+      <div class="card-title">Projekty, které se prodávají</div>
+      <div class="card-desc">12 projektů k výrobě a prodeji · Od prkénka po šperkovnici · Kde a za kolik prodat</div>
+      <a class="btn" href="bono-b1-projekty-se-prodavaji.pdf" download>
         <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 12l-4-4h2.5V3h3v5H12L8 12zm-5 2h10v-1.5H3V14z"/></svg>
         Stáhnout PDF
+      </a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-icon b2">🔧</div>
+    <div class="card-info">
+      <div class="card-label">Bonus B2</div>
+      <div class="card-title">Průvodce frézami</div>
+      <div class="card-desc">16 fréz pro ruční frézu · Profily a croquis · Tabulka otáček a použití</div>
+      <a class="btn" href="bono-b2-pruvodce-frezami.pdf" download>
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 12l-4-4h2.5V3h3v5H12L8 12zm-5 2h10v-1.5H3V14z"/></svg>
+        Stáhnout PDF
+      </a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-icon b3">🔗</div>
+    <div class="card-info">
+      <div class="card-label">Bonus B3</div>
+      <div class="card-title">Kolíkové spoje — průvodce</div>
+      <div class="card-desc">Tabulka rozměrů · Krok za krokem · Nejčastější chyby a jak je opravit</div>
+      <a class="btn" href="bono-b3-kolikove-spoje.pdf" download>
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 12l-4-4h2.5V3h3v5H12L8 12zm-5 2h10v-1.5H3V14z"/></svg>
+        Stáhnout PDF
+      </a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-icon b4">🌲</div>
+    <div class="card-info">
+      <div class="card-label">Bonus B4</div>
+      <div class="card-title">Jak správně nakupovat dřevo a kování</div>
+      <div class="card-desc">Druhy dřeva · Jak číst vlhkost a vady · Kde nakupovat · Co mít vždy na skladě</div>
+      <a class="btn" href="bono-b4-nakup-dreva-kovani.pdf" download>
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 12l-4-4h2.5V3h3v5H12L8 12zm-5 2h10v-1.5H3V14z"/></svg>
+        Stáhnout PDF
+      </a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-icon b5">🛡</div>
+    <div class="card-info">
+      <div class="card-label">Bonus B5</div>
+      <div class="card-title">Bezpečnost v dílně</div>
+      <div class="card-desc">Zpětný ráz · Ochranné pomůcky · Elektrobezpečnost · První pomoc při úrazu</div>
+      <a class="btn" href="bono-b5-bezpecnost-dilna.pdf" download>
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 12l-4-4h2.5V3h3v5H12L8 12zm-5 2h10v-1.5H3V14z"/></svg>
+        Stáhnout PDF
+      </a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-icon b6">⚙️</div>
+    <div class="card-info">
+      <div class="card-label">Bonus B6</div>
+      <div class="card-title">Seřízení strojů a plánování dílny</div>
+      <div class="card-desc">Okružní pila · Ruční fréza · Vrtací stojan · Plán dílny v jedné garáži</div>
+      <a class="btn" href="bono-b6-serizeni-stroju.pdf" download>
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 12l-4-4h2.5V3h3v5H12L8 12zm-5 2h10v-1.5H3V14z"/></svg>
+        Stáhnout PDF
+      </a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-icon b7">🧮</div>
+    <div class="card-info">
+      <div class="card-label">Bonus B7 — Interaktivní nástroj</div>
+      <div class="card-title">Kalkulačka řezů</div>
+      <div class="card-desc">Optimalizace odpadu · Počet kusů z desky · Délka při náklonu · Kolíkové spoje — online kalkulátor</div>
+      <a class="btn btn-outline" href="kalkulacka-rezu.html" target="_blank">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8.5 1a6.5 6.5 0 110 13A6.5 6.5 0 018.5 1zM8 4v4.5l3 1.5-.5 1-3.5-1.75V4H8z"/></svg>
+        Otevřít kalkulátor
       </a>
     </div>
   </div>
